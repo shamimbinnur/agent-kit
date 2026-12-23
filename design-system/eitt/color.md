@@ -2,6 +2,20 @@
 
 Choose a palette for meaning and a step for the element’s role. Keep the token name the same in both themes. For example, a success message can use `green-200` for its background and `green-1020` for its text.
 
+## CSS variable naming
+
+```css
+:root {
+  --primary: #424242;
+  --secondary: #6b6b6b;
+  --background: #fdfdfd;
+  --border: #F1F1F1;
+  --typo-primary: #383838;
+  --typo-secondary: #6B6B6B;
+  --surface: #F9F9F9;
+}
+```
+
 ## Choosing a step
 
 | Steps | Role | Example |
