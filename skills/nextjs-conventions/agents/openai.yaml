@@ -1,0 +1,3 @@
+interface:
+  display_name: "Next.js Conventions"
+  short_description: "Apply Agent Kit conventions to Next.js App Router projects"

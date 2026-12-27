@@ -1,0 +1,88 @@
+/* Load once. Set data-theme="dark" on html for dark mode. */
+:root {
+  color-scheme: light;
+  --background: #fdfdfd;
+  --workspace: #ffffff;
+  --surface: #f9f9f9;
+  --border: #f1f1f1;
+  --control-border: #767676;
+  --typo-primary: #383838;
+  --typo-secondary: #6b6b6b;
+  --secondary: var(--typo-secondary);
+  --primary: #424242;
+  --on-primary: #ffffff;
+  --primary-hover: #303030;
+  --primary-pressed: #202020;
+  --hover: #f3f3f3;
+  --pressed: #ededed;
+  --selected: #eeedff;
+  --accent: #4f46e5;
+  --chart-line: #8076f8;
+  --danger: #641723;
+  --danger-bg: #fff7f7;
+  --success: #193b2d;
+  --success-bg: #f4fbf6;
+  --warning: #4f3422;
+  --warning-bg: #fefbe9;
+
+  --font-ui: Inter, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --type-page: 600 1.5rem/2rem var(--font-ui);
+  --type-section: 600 1.125rem/1.5rem var(--font-ui);
+  --type-metric: 600 2.25rem/2.75rem var(--font-ui);
+  --type-body: 400 .875rem/1.25rem var(--font-ui);
+  --type-action: 500 .8125rem/1.25rem var(--font-ui);
+  --type-meta: 400 .75rem/1rem var(--font-ui);
+  --type-reading: 400 1rem/1.75rem var(--font-ui);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --radius-field: 12px;
+  --radius-panel: 16px;
+  --radius-workspace: 24px;
+  --radius-pill: 999px;
+  --shadow-raised: 0 0 0 1px #20203212, 0 4px 12px -6px #20203212;
+  --shadow-floating: 0 0 0 1px #20203212, 0 12px 36px -8px #20203230;
+  --feedback-duration: 140ms;
+  --panel-duration: 200ms;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #111111;
+  --workspace: #191919;
+  --surface: #222222;
+  --border: #3a3a3a;
+  --control-border: #929292;
+  --typo-primary: #eeeeee;
+  --typo-secondary: #b4b4b4;
+  --primary: #eeeeee;
+  --on-primary: #111111;
+  --primary-hover: #e0e0e0;
+  --primary-pressed: #cecece;
+  --hover: #2a2a2a;
+  --pressed: #313131;
+  --selected: #302d50;
+  --accent: #a5b4fc;
+  --chart-line: #a59bff;
+  --danger: #ffd1d9;
+  --danger-bg: #201314;
+  --success: #b1f1cb;
+  --success-bg: #121b17;
+  --warning: #ffe7b3;
+  --warning-bg: #1d180f;
+  --shadow-raised: 0 0 0 1px #ffffff1a, 0 4px 12px -6px #0006;
+  --shadow-floating: 0 0 0 1px #ffffff1a, 0 12px 36px -8px #0009;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --feedback-duration: 0ms;
+    --panel-duration: 0ms;
+  }
+}

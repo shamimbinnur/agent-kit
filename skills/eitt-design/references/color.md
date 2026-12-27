@@ -2,19 +2,21 @@
 
 Choose a palette for meaning and a step for the element’s role. Keep the token name the same in both themes. For example, a success message can use `green-200` for its background and `green-1020` for its text.
 
-## CSS variable naming
+## Semantic colors
 
-```css
-:root {
-  --primary: #424242;
-  --secondary: #6b6b6b;
-  --background: #fdfdfd;
-  --border: #F1F1F1;
-  --typo-primary: #383838;
-  --typo-secondary: #6B6B6B;
-  --surface: #F9F9F9;
-}
-```
+Use [tokens.css](../assets/tokens.css) for theme values. Keep the palette below for choosing new combinations. The same role can use different steps in each theme.
+
+| Role | CSS variables | Use |
+| --- | --- | --- |
+| Layers | `--background`, `--workspace`, `--surface` | Frame and rail, main area, recessed search or list |
+| Text | `--typo-primary`, `--typo-secondary` | Body and headings, metadata and hints. `--secondary` aliases secondary text. |
+| Edges | `--border`, `--control-border` | Decorative separators, required control outlines |
+| Main action | `--primary`, `--primary-hover`, `--primary-pressed` | Keep `--on-primary` for the label in all three states |
+| Rows | `--hover`, `--pressed`, `--selected` | Replace the background with the state color. Stacked translucent fills can reduce text contrast. |
+| Emphasis | `--accent`, `--chart-line` | Focus and selection markers, trend lines on the workspace |
+| Status | `--success`, `--warning`, `--danger` | Pair each with its matching `-bg` role and a clear label |
+
+Use small areas of color. Keep avatar colors stable per identity. Reserve gradients for a single meaningful highlight, such as a live clock. Keep chart labels in text colors.
 
 ## Choosing a step
 
@@ -110,21 +112,11 @@ Warnings and conditions that need attention.
 
 ## CSS example
 
-Set `data-theme="dark"` on the root element to switch themes. The component uses the same two tokens in either mode.
+Load the shared tokens first. The success roles map to green steps 200 and 1020 in both themes.
 
 ```css
-:root {
-  --eitt-green-200: #F4FBF6;
-  --eitt-green-1020: #193B2D;
-}
-
-:root[data-theme="dark"] {
-  --eitt-green-200: #121B17;
-  --eitt-green-1020: #B1F1CB;
-}
-
 .success-message {
-  background-color: var(--eitt-green-200);
-  color: var(--eitt-green-1020);
+  background-color: var(--success-bg);
+  color: var(--success);
 }
 ```
